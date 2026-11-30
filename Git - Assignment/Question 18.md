@@ -1,12 +1,10 @@
-# Question 18 – Conflict in the Middle of a Rebase
+// Conflict in the Middle of a Rebase //
 
-```bash
-# Resolve pricing.c to this line:
+# Resolve the conflict in pricing.c:
 #define DISCOUNT_RATE 15
 
 git add pricing.c
 git rebase --continue
 
-# To cancel the rebase instead:
+# To cancel:
 git rebase --abort
-```
