@@ -1,6 +1,6 @@
                            // Starting Version Control for a Billing Project //
 
-mkdir billing-app
-cd billing-app
-git init -b main
-git status
+1. mkdir billing-app
+2. cd billing-app
+3. git init -b main
+4. git status
