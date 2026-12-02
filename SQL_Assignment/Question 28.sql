@@ -1,6 +1,3 @@
-                                               --  UPDATE --
-
-
 -- Increase Product Price --
 
 UPDATE products
