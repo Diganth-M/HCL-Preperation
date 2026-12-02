@@ -1,6 +1,3 @@
-                                               --  UPDATE --
-
-
 -- Update Employee Department --
 
 UPDATE employees
