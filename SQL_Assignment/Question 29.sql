@@ -1,6 +1,3 @@
-                                               --  UPDATE --
-
-
 -- Update Delivery Charges --
 
 UPDATE orders
