@@ -3,7 +3,7 @@
 CREATE TABLE students (
     student_id INT PRIMARY KEY,
     student_name VARCHAR(100) NOT NULL,
-    email VARCHAR(100) NOT NULL UNIQUE,
+    email VARCHAR(150) NOT NULL UNIQUE,
     age INT CHECK (age >= 17)
 );
 
