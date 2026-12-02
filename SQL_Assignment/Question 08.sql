@@ -3,7 +3,7 @@
 CREATE TABLE customers (
     customer_id INT PRIMARY KEY,
     customer_name VARCHAR(100) NOT NULL,
-    email VARCHAR(100) NOT NULL UNIQUE
+    email VARCHAR(150) NOT NULL UNIQUE
 );
 
 CREATE TABLE orders (
