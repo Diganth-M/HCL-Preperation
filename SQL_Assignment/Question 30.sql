@@ -1,6 +1,3 @@
-                                               --  UPDATE --
-
-
 -- Upgrade Customer Membership --
 
 UPDATE customers
