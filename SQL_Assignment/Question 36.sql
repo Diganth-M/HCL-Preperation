@@ -1,0 +1,6 @@
+-- INNER JOIN --
+
+SELECT employees.employee_name, departments.department_name
+FROM employees
+INNER JOIN departments
+ON employees.department_id = departments.department_id;
